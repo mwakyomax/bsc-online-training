@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search - BSC Online Training</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/search.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>BSC Training</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <a href="courses.html"><i class="fas fa-book"></i> Courses</a>
+                <a href="search.html" class="active"><i class="fas fa-search"></i> Search</a>
+                <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+                
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-outline"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="register.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Register</a>
+                </div>
+            </div>
+            
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Search Hero -->
+    <section class="search-hero">
+        <div class="container">
+            <h1>Search Our Learning Resources</h1>
+            <p>Find courses, materials, tutorials, and more</p>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search for courses, tutorials, materials...">
+                    <button id="searchButton">Search</button>
+                </div>
+                
+                <div class="search-options">
+                    <div class="search-filter">
+                        <span>Filter by:</span>
+                        <select id="filterCategory">
+                            <option value="all">All Categories</option>
+                            <option value="course">Courses</option>
+                            <option value="tutorial">Tutorials</option>
+                            <option value="book">Books</option>
+                            <option value="video">Videos</option>
+                            <option value="article">Articles</option>
+                        </select>
+                    </div>
+                    
+                    <div class="search-tags">
+                        <span>Popular Searches:</span>
+                        <div class="tags">
+                            <span class="tag" data-search="cyber security">Cyber Security</span>
+                            <span class="tag" data-search="cloud computing">Cloud Computing</span>
+                            <span class="tag" data-search="database">Database</span>
+                            <span class="tag" data-search="networking">Networking</span>
+                            <span class="tag" data-search="programming">Programming</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Results -->
+    <section class="section">
+        <div class="container">
+            <div class="search-results-header">
+                <h2 id="resultsTitle">Search Results</h2>
+                <div class="results-count">
+                    <span id="resultsCount">0</span> results found
+                </div>
+            </div>
+            
+            <div class="search-sidebar-layout">
+                <!-- Filters Sidebar -->
+                <aside class="filters-sidebar">
+                    <div class="filter-group">
+                        <h3>Category</h3>
+                        <div class="filter-options">
+                            <label class="checkbox">
+                                <input type="checkbox" value="cyber" checked>
+                                <span>Cyber Security</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="cloud" checked>
+                                <span>Cloud Computing</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="it" checked>
+                                <span>IT Foundation</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="network" checked>
+                                <span>Networking</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="database" checked>
+                                <span>Database</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="maintenance" checked>
+                                <span>Maintenance</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h3>Content Type</h3>
+                        <div class="filter-options">
+                            <label class="checkbox">
+                                <input type="checkbox" value="course" checked>
+                                <span>Courses</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="tutorial" checked>
+                                <span>Tutorials</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="video" checked>
+                                <span>Videos</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="book" checked>
+                                <span>Books</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="article" checked>
+                                <span>Articles</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h3>Difficulty</h3>
+                        <div class="filter-options">
+                            <label class="checkbox">
+                                <input type="checkbox" value="beginner" checked>
+                                <span>Beginner</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="intermediate" checked>
+                                <span>Intermediate</span>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" value="advanced" checked>
+                                <span>Advanced</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h3>Price</h3>
+                        <div class="filter-options">
+                            <label class="radio">
+                                <input type="radio" name="price" value="all" checked>
+                                <span>All Prices</span>
+                            </label>
+                            <label class="radio">
+                                <input type="radio" name="price" value="free">
+                                <span>Free</span>
+                            </label>
+                            <label class="radio">
+                                <input type="radio" name="price" value="paid">
+                                <span>Paid</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <button id="applyFilters" class="btn btn-primary">Apply Filters</button>
+                    <button id="clearFilters" class="btn btn-outline">Clear All</button>
+                </aside>
+                <main class="results-main">
+                    <div id="loadingSpinner" class="loading-spinner">
+                        <div class="spinner"></div>
+                        <p>Searching...</p>
+                    </div>
+                    
+                    <div id="noResults" class="no-results">
+                        <i class="fas fa-search"></i>
+                        <h3>No results found</h3>
+                        <p>Try adjusting your search terms or filters</p>
+                    </div>
+                    
+                    <div id="searchResults" class="search-results-grid">
+                    </div>
+                    
+                    <div class="pagination" id="pagination">
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Resources -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Learning Resources</h2>
+                <p>Check out our most popular resources</p>
+            </div>
+            
+            <div class="featured-resources">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="resource-content">
+                        <h3>Free Cyber Security Tutorial</h3>
+                        <p>Learn the basics of cyber security with our free introductory course</p>
+                        <a href="#" class="btn btn-outline">Start Learning</a>
+                    </div>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="resource-content">
+                        <h3>Cloud Computing E-Book</h3>
+                        <p>Download our comprehensive guide to cloud computing technologies</p>
+                        <a href="#" class="btn btn-outline">Download Now</a>
+                    </div>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="resource-content">
+                        <h3>IT Certification Roadmap</h3>
+                        <p>Plan your IT career with our step-by-step certification guide</p>
+                        <a href="#" class="btn btn-outline">View PDF</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>BSC Training</span>
+                    </a>
+                    <p>Advancing IT education through quality online training programs since 2025.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="search.html">Search</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="#cyber">Cyber Security</a></li>
+                        <li><a href="#cloud">Cloud Computing</a></li>
+                        <li><a href="#it">IT Foundation</a></li>
+                        <li><a href="#network">Network Foundation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@bsctraining.com</li>
+                        <li><i class="fas fa-phone"></i> +255629899017</li>
+                        <li><i class="fas fa-map-marker-alt"></i> St joseph university Street, Dar es Salaam City</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 BSC Online Training. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>

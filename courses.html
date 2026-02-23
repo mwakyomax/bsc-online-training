@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - BSC Online Training</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/courses.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>BSC Training</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <a href="courses.html" class="active"><i class="fas fa-book"></i> Courses</a>
+                <a href="search.html"><i class="fas fa-search"></i> Search</a>
+                <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+                
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-outline"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="register.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Register</a>
+                </div>
+            </div>
+            
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Courses Header -->
+    <section class="courses-header">
+        <div class="container">
+            <h1>Our Courses</h1>
+            <p>Choose from our comprehensive range of IT courses designed for your career growth</p>
+            
+            <div class="courses-filter">
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All Courses</button>
+                    <button class="filter-btn" data-filter="cyber">Cyber Security</button>
+                    <button class="filter-btn" data-filter="cloud">Cloud Computing</button>
+                    <button class="filter-btn" data-filter="it">IT Foundation</button>
+                    <button class="filter-btn" data-filter="network">Networking</button>
+                    <button class="filter-btn" data-filter="database">Database</button>
+                    <button class="filter-btn" data-filter="maintenance">Maintenance</button>
+                </div>
+                
+                <div class="sort-options">
+                    <select id="sortCourses">
+                        <option value="popular">Most Popular</option>
+                        <option value="newest">Newest</option>
+                        <option value="rating">Highest Rating</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="courses-container">
+                <!-- Cyber Security Course -->
+                <div class="course-card detailed" data-category="cyber">
+                    <div class="course-badge">Bestseller</div>
+                    <div class="course-image">
+                        <img src="assets/images/cyber-security.jpg" alt="Cyber Security">
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category cyber">Cyber Security</span>
+                        <h3>Cyber Security Professional</h3>
+                        <p class="course-description">Learn network security, ethical hacking, encryption, and protection techniques to secure digital assets.</p>
+                        
+                        <div class="course-instructor">
+                            <img src="assets/images/elieza.jpg" alt="Instructor">
+                            <span>Prof. Elieza Mwakyoma</span>
+                        </div>
+                        
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 40 Hours</span>
+                            <span><i class="fas fa-users"></i> 1,250 Students</span>
+                            <span><i class="fas fa-star"></i> 4.8 (320 reviews)</span>
+                        </div>
+                        
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="original-price">$399.99</span>
+                                <span class="discount-price">$299.99</span>
+                            </div>
+                            <button class="btn btn-primary enroll-btn" data-course="cyber">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cloud Computing Course -->
+                <div class="course-card detailed" data-category="cloud">
+                    <div class="course-badge">New</div>
+                    <div class="course-image">
+                        <img src="assets/images/cloud-computing.jpg" alt="Cloud Computing">
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category cloud">Cloud Computing</span>
+                        <h3>AWS & Azure Cloud Master</h3>
+                        <p class="course-description">Master cloud platforms including AWS, Azure, and Google Cloud for scalable solutions.</p>
+                        
+                        <div class="course-instructor">
+                            <img src="assets/images/instructor2.jpg" alt="Instructor">
+                            <span>Prof. Shamila Omary Mwenda</span>
+                        </div>
+                        
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 35 Hours</span>
+                            <span><i class="fas fa-users"></i> 980 Students</span>
+                            <span><i class="fas fa-star"></i> 4.7 (280 reviews)</span>
+                        </div>
+                        
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="original-price">$299.99</span>
+                                <span class="discount-price">$249.99</span>
+                            </div>
+                            <button class="btn btn-primary enroll-btn" data-course="cloud">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- IT Foundation Course -->
+                <div class="course-card detailed" data-category="it">
+                    <div class="course-badge">Beginner</div>
+                    <div class="course-image">
+                        <img src="assets/images/it-foundation.jpg" alt="IT Foundation">
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category it">IT Foundation</span>
+                        <h3>Computer Fundamentals & IT Basics</h3>
+                        <p class="course-description">Learn basic IT concepts, hardware, software fundamentals, and system administration.</p>
+                        
+                        <div class="course-instructor">
+                            <img src="assets/images/instructor3.jpg" alt="Instructor">
+                            <span>Prof. Poul Maguta</span>
+                        </div>
+                        
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 30 Hours</span>
+                            <span><i class="fas fa-users"></i> 2,150 Students</span>
+                            <span><i class="fas fa-star"></i> 4.5 (410 reviews)</span>
+                        </div>
+                        
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="original-price">$199.99</span>
+                                <span class="discount-price">$149.99</span>
+                            </div>
+                            <button class="btn btn-primary enroll-btn" data-course="it">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Network Foundation Course -->
+                <div class="course-card detailed" data-category="network">
+                    <div class="course-image">
+                        <img src="assets/images/network-foundation.jpg" alt="Network Foundation">
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category network">Network Foundation</span>
+                        <h3>Networking Protocols & Infrastructure</h3>
+                        <p class="course-description">Understanding networking protocols, infrastructure, and communication systems.</p>
+                        
+                        <div class="course-instructor">
+                            <img src="assets/images/instructor4.jpg" alt="Instructor">
+                            <span>Prof. Mkama Magai</span>
+                        </div>
+                        
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 45 Hours</span>
+                            <span><i class="fas fa-users"></i> 890 Students</span>
+                            <span><i class="fas fa-star"></i> 4.6 (190 reviews)</span>
+                        </div>
+                        
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="original-price">$249.99</span>
+                                <span class="discount-price">$199.99</span>
+                            </div>
+                            <button class="btn btn-primary enroll-btn" data-course="network">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Database Management Course -->
+                <div class="course-card detailed" data-category="database">
+                    <div class="course-badge">Popular</div>
+                    <div class="course-image">
+                        <img src="assets/images/database.jpg" alt="Database Management">
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category database">Database Management</span>
+                        <h3>SQL & NoSQL Database Administration</h3>
+                        <p class="course-description">Learn SQL, NoSQL, database design principles, and data management techniques.</p>
+                        
+                        <div class="course-instructor">
+                            <img src="assets/images/instructor5.jpg" alt="Instructor">
+                            <span>Prof. Marry Chacha</span>
+                        </div>
+                        
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 50 Hours</span>
+                            <span><i class="fas fa-users"></i> 1,120 Students</span>
+                            <span><i class="fas fa-star"></i> 4.7 (340 reviews)</span>
+                        </div>
+                        
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="original-price">$329.99</span>
+                                <span class="discount-price">$279.99</span>
+                            </div>
+                            <button class="btn btn-primary enroll-btn" data-course="database">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Computer Maintenance Course -->
+                <div class="course-card detailed" data-category="maintenance">
+                    <div class="course-image">
+                        <img src="assets/images/computer-maintenance.jpg" alt="Computer Maintenance">
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category maintenance">Computer Maintenance</span>
+                        <h3>Hardware Troubleshooting & Repair</h3>
+                        <p class="course-description">Learn hardware troubleshooting, system maintenance, and performance optimization.</p>
+                        
+                        <div class="course-instructor">
+                            <img src="assets/images/instructor6.jpg" alt="Instructor">
+                            <span>Prof. Mkama Magai</span>
+                        </div>
+                        
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 25 Hours</span>
+                            <span><i class="fas fa-users"></i> 1,450 Students</span>
+                            <span><i class="fas fa-star"></i> 4.4 (290 reviews)</span>
+                        </div>
+                        
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="original-price">$229.99</span>
+                                <span class="discount-price">$179.99</span>
+                            </div>
+                            <button class="btn btn-primary enroll-btn" data-course="maintenance">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Course Details Modal -->
+            <div id="courseModal" class="modal">
+                <div class="modal-content">
+                    <span class="close-modal">&times;</span>
+                    <div id="modalContent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Features -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>What You'll Get</h2>
+                <p>Everything you need to succeed in your learning journey</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>HD Video Lectures</h3>
+                    <p>High-quality video lessons from industry experts</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3>Downloadable Resources</h3>
+                    <p>Access to course materials, PDFs, and resources</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certification</h3>
+                    <p>Get recognized certificate upon completion</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Q&A Support</h3>
+                    <p>Direct access to instructors for questions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to common questions about our courses</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do I enroll in a course?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Simply click the "Enroll Now" button on any course page, create an account or login, and complete the payment process.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Are there any prerequisites for the courses?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Most beginner courses require no prerequisites. Advanced courses may require basic knowledge of the subject.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long do I have access to the course?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You get lifetime access to all course materials after enrollment.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I get a refund?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a 30-day money-back guarantee if you're not satisfied with the course.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>BSC Training</span>
+                    </a>
+                    <p>Advancing IT education through quality online training programs since 2025.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="search.html">Search</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="#cyber">Cyber Security</a></li>
+                        <li><a href="#cloud">Cloud Computing</a></li>
+                        <li><a href="#it">IT Foundation</a></li>
+                        <li><a href="#network">Network Foundation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@bsctraining.com</li>
+                        <li><i class="fas fa-phone"></i> +255629899017</li>
+                        <li><i class="fas fa-map-marker-alt"></i> St Joseph University, Dar as Salaam City</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 BSC Online Training. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/courses.js"></script>
+</body>
+</html>
